@@ -1,0 +1,302 @@
+/* Author: Cristhian Valladares
+    Date: 4/19/2026
+    final project */
+
+
+
+
+
+header {
+    & a, h2 {
+        text-decoration: none;
+        color: black;
+    }
+}
+
+/* winner / top scores page */
+
+.secondary-page {
+    & h1 {
+        text-align: center;
+        margin-bottom: 1em;
+        padding: 1em 1em .1em 6em;
+    }
+
+    & .secondary-layout {
+        display: flex;
+        gap: 2em;
+        align-items: first baseline;
+    }
+
+    & .secondary-text {
+        flex: 2;
+
+        & p {
+            max-width: 400px;
+        }
+    }
+
+    & .secondary-list {
+        flex: 1;
+
+        & ol {
+             padding-right: 1.5em;
+
+        }
+
+        & li {
+            margin-bottom: .1em;
+            line-height: 1.5;
+            padding: .5em .8em 0 .20em;
+        }
+    }
+
+    & .secondary-image {
+        margin-top: 1.5em;
+        text-align: center;
+
+        & img {
+            max-width: 700px;
+            padding: 1em;
+            height: auto;
+        }
+    }
+
+
+}
+
+
+
+@media only screen and (max-width: 800px) {
+
+
+    .secondary-page {
+        & h1 {
+
+            text-align: center;
+            margin-bottom: 1em;
+            padding: .3em .1em;
+
+        }
+
+        & .secondary-layout {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        & .secondary-text, .secondary-list, .secondary-image {
+            width: 100%;
+            flex: none;
+
+        }
+
+        & .secondary-image {
+            & img {
+                max-width: 100%;
+                padding: 1em 0;
+            }
+        }
+
+
+    }
+
+}
+
+/* player page*/
+
+.players-page {
+    
+    & h1 {
+        text-align: center;
+    }
+
+    & img {
+        max-width: 400px;
+        display: block;
+        margin: auto;
+    }
+
+    & p {
+        margin-top: 2em;
+        max-width: 1000px;
+        
+    }
+
+    & ul{
+        list-style: none;
+        
+    }
+
+    & li {
+        max-width: 700px;
+        line-height: 1.5;
+        margin-top: 1em;
+    }
+
+}
+
+@media only screen and (max-width: 800px) { 
+    .players-page {
+        & h1 {
+            text-align: center;
+        }
+
+        & p, ul, li, img {
+            width: 100%;
+        }
+    }
+
+
+
+}
+
+/* national teams page*/
+
+.national-team {
+
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+
+    & h1{
+        width: 100%;
+        text-align: center;
+        font-size: 250%;
+    }
+
+
+    & .team-main {
+        flex: 2;
+
+        & p {
+            max-width: 500px;
+        }
+
+        & ul{
+            list-style: none;
+            margin-top: 1em;
+        }
+
+        & li {
+            margin-top: .1em;
+            line-height: 1.3;
+        }
+
+
+    }
+
+
+    & .national-team-image {
+        flex: 1;
+
+        & img {
+            max-width: 400px;
+            padding: 1em;
+        }
+    }
+}
+
+
+@media only screen and (max-width: 800px) {
+
+    .national-team {
+        flex-direction: column;
+        align-items: flex-start;
+
+        & p, ul, li, img {
+            width: 100%;
+            flex: none;
+        }
+    }
+}
+
+
+/* Email page */
+
+
+.email-page{
+
+    & label {
+        display: block;
+		margin-bottom: .2em;
+	}
+
+
+    	& input{
+		width: 500px;
+		padding: .5em;
+		margin-bottom: .5em;
+		border-radius: 4px;
+		box-sizing: border-box;
+	}
+
+    & button {
+		font-weight: bold;
+		width: 10em;
+		background-color: var(--primary-color);
+		color: var(--light_menu);
+		border-radius: 4px;
+		padding: .6em;
+		margin-bottom: 2em;
+        margin-top: 2em;
+        display: block;
+	}
+
+    & .contact-information {
+        margin-top: 2em;
+    }
+}
+
+
+@media only screen and (max-width: 800px) {
+
+    .email-page {
+        display: block;
+
+
+        & input {
+            width: 100%;
+        }
+    }
+}
+
+/* History page */
+
+.history-page {
+    & h1 {
+        text-align: center;
+    }
+
+    & p {
+        margin-top: 2em;
+    }
+
+    & .history-page-video {
+       
+        text-align: center;
+        height: auto;
+        display: block;
+
+        & video {
+            width: 100%;
+            margin-top: 2em;
+        }
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

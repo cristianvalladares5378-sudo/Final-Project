@@ -1,0 +1,185 @@
+/* Author: Cristhian Valladares
+    Date: 4/19/2026
+    final project */
+
+.menu {
+    position: absolute;
+	left: 0;
+	background-color: var(--dark_menu);
+	width: 40%;
+	display: none;
+    
+	
+    & li {
+        position: relative;
+    }
+}
+
+
+.navbar {
+    clear: left;
+	position: relative;
+	background-color: var(--dark_menu);
+    font-size: 80%;
+
+	& a {
+		display: block;
+		padding: 1em;
+		text-decoration: none;
+		margin: .25em;
+		color: var(--light_menu);
+	}
+
+    & a.current {
+        background-color: lightblue; 
+        color: var(--primary-color);        
+        font-weight: bold;
+    }
+
+	& a:hover, a:focus {
+		background-color: var(--primary-color);
+		color: var(--dark_menu);
+	}
+	& ul {
+		list-style-type: none;
+		padding: 0;
+		margin: 0;
+	}
+}
+
+.menu-btn {
+	display: block;
+	padding: 1em;
+	color: var(--light_menu);
+	cursor: pointer;
+}
+
+.menu-btn::after {
+	content: "\2630";
+}
+
+#checkbox-toggle {
+	display: none;
+}
+
+
+#checkbox-toggle:checked ~ .menu {
+	display: block;
+}
+
+#checkbox-toggle:checked ~ .menu-btn::after {
+	content: "\2716";
+}
+
+.menu li:has(.submenu) {
+	position: relative;
+
+    & > a::after {
+        content: "\25b6";
+        font-size: small;
+    }
+
+	& small { 
+		margin-left: .25em; 
+	}
+	&:hover > .submenu {
+		display: block;
+	}
+}
+
+.submenu {
+	position: absolute;
+    top: 0;
+	left: 100%;
+    width: 100%;
+	background-color: var(--dark_menu);
+	color: var(--light_menu);
+	display: none;
+
+	& > li a { 
+		margin: 2px; 
+	}
+}
+
+
+
+.menu > li:first-child a { margin-left: 0; }
+.menu > li:last-child a { margin-right: 0; }
+
+
+@media only screen and (min-width: 800px) {
+
+	.navbar {
+        display: block;
+    }
+
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        position: relative;
+        width: 100%;
+        background-color: var(--dark_menu);
+		
+
+        & li {
+            flex-basis: 20%;
+            text-align: center;
+
+        }
+    }
+
+    .menu li:has(.submenu) {
+        position: relative;
+
+        & > a::after {
+            content: " \25BE";
+            font-size: small;
+        }
+
+        &:hover > .submenu {
+            display: block;
+        }
+    }
+
+    .submenu {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: var(--dark_menu);
+        color: var(--light_menu);
+        display: none;
+    }
+
+	.menu-btn {
+    display: none;
+}
+
+#checkbox-toggle {
+    display: none;
+}
+
+#checkbox-toggle:checked ~ .menu { 
+
+	display: flex;
+
+
+}
+
+    .navbar {
+        & a {
+            margin: 0 1px 2px;
+        }
+    }
+
+    .menu > li:first-child a {
+        margin-left: 0;
+    }
+
+    .menu > li:last-child a {
+        margin-right: 0;
+    }
+
+}	
+

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Author: Cristhian Valladares
+    Date 4/18/2026 
+    final project -->  
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Email</title>
+	<link rel="icon" href="../images/trophy.png">
+	<link rel="stylesheet" href="../styles/main.css">
+	<link rel="stylesheet" href="../styles/menu.css">
+    <link rel="stylesheet" href="../styles/pages.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+	
+</head>
+<body>
+	<header>
+		<a href="../index.html" title="go to home page">
+			<img src="../images/trophy.png" alt="world cup logo">
+		</a>
+		<a href="../index.html" title="go to home page">	
+			<h2>FIFA World Cup</h2>	
+		</a>	
+			
+
+	</header>
+
+	<nav class="navbar">
+		<input type="checkbox" id="checkbox-toggle" />
+    	<label for="checkbox-toggle" class="menu-btn"></label>
+
+		<ul class="menu">
+			<li><a href="../index.html">Home</a></li>
+			<li>
+			<a href="../winners/index.html">Winners </a>
+			<ul class="submenu">
+				<li><a href="../winners/brazil.html">Brazil </a></li>
+				<li><a href="../winners/germany.html">Germany </a> </li>
+				<li><a href="../winners/italy.html">Italy </a></li>
+				<li><a href="../winners/argentina.html">Argentina </a></li>
+				<li><a href="../winners/france.html">France </a></li>
+			</ul>
+			</li>
+
+			<li><a href="../history/index.html">History </a></li>
+			
+		
+			<li>
+			<a href="../top_scores/index.html">Top Goal Scorers </a>
+			<ul class="submenu">
+				<li><a href="../top_scores/klose.html">Miroslav Klose </a></li>
+				<li><a href="../top_scores/ronaldo.html">Ronaldo Nazário </a></li>
+				<li><a href="../top_scores/muller.html">Gerd Muller </a></li>
+			</ul>	 
+			</li>
+			<li><a class="current" href="../email/index.html">Join Email  </a></li>
+		</ul>
+	</nav>
+
+
+	<main class="main-content-page">
+        <section class="email-page">
+        <h1>Join us!</h1>
+
+        <form action="confirm.html" method="get" class="email-form">
+
+            <label for="first_name">First name:</label>
+            <input type="text" name="first_name" id="first_name" required autofocus
+			placeholder="e.g. Carlos">
+
+            <label for="last_name">Last name:</label>
+		    <input type="text" name="last_name" id="last_name" required
+			placeholder="e.g. Williams">
+
+            <label for="email">Email:</label>
+		    <input type="email" name="email" id="email" required
+			placeholder="e.g. example@email.com">
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" 
+            pattern="\d{3}[\-]\d{3}[\-]\d{4}"
+			placeholder="Optional: 999-999-9999"
+            title="must be: 999-999-9999">
+
+            <button type="submit">Subscribe</button>
+        </form>
+
+        <div class="contact-information">
+            <i class="fa-solid fa-envelope"></i>
+            <a href="mailto:support@soccer.com">Contact us if you have any problems </a>
+        </div>
+       
+    </section>
+        
+		
+
+	</main>	
+	<footer>
+		<p>&copy; 2026 Cristhian Valladares</p>
+		<p>Information based on FIFA and Wikipedia</p>
+	</footer>
+
+
+	
+</body>
+</html>
